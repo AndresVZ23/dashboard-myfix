@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+*.local
+_dump.json
+_view*.txt
+.DS_Store
+
+# Datos sensibles (pacientes y finanzas) — NO se suben a un repositorio.
+# La app en producción toma los datos de Google Sheets, no de estos archivos.
+database/
+server/db.json
+src/data/presupuesto.json
+google-sheets-import/

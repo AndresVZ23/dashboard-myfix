@@ -1,0 +1,27 @@
+{
+  "name": "web-consultora-rocio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Plataforma de dashboards y registro de citas - Consultorio Psicologico Dra. Rocio Ramirez",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/server.js",
+    "start": "concurrently -n SERVER,WEB -c green,cyan \"npm:server\" \"npm:dev\"",
+    "build": "vite build",
+    "preview": "node server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.1",
+    "vite": "^5.4.8"
+  }
+}
